@@ -1,0 +1,16 @@
+CustomerID,CustomerSegment,ChurnRiskScore,RiskCategory,MainRiskReasons,RecommendedAction
+CUST-1001,New Customers,66,High Risk,Tenure 12 months or less; Month-to-month contract; 2 or more support tickets,"Priority retention campaign: personal outreach, support review, contract/pricing review"
+CUST-1002,Loyal Customers,0,Low Risk,No dominant rule-based risk factor,Maintain satisfaction; offer loyalty benefits and monitor for behavioral change
+CUST-1003,At-Risk Customers,99,High Risk,Tenure 6 months or less; Month-to-month contract; 4 or more support tickets; UPI payment method,"Priority retention campaign: personal outreach, support review, contract/pricing review; assign account-care escalation"
+CUST-1004,High Value Customers,0,Low Risk,No dominant rule-based risk factor,Maintain satisfaction; offer loyalty benefits and monitor for behavioral change
+CUST-1005,At-Risk Customers,88,High Risk,Tenure 12 months or less; Month-to-month contract; 4 or more support tickets; Debit Card payment method,"Priority retention campaign: personal outreach, support review, contract/pricing review; assign account-care escalation"
+CUST-1006,Low Engagement Customers,20,Low Risk,2 or more support tickets; UPI payment method,Maintain satisfaction; offer loyalty benefits and monitor for behavioral change
+CUST-1007,At-Risk Customers,90,High Risk,Tenure 6 months or less; Month-to-month contract; 4 or more support tickets,"Priority retention campaign: personal outreach, support review, contract/pricing review; assign account-care escalation"
+CUST-1008,High Value Customers,0,Low Risk,No dominant rule-based risk factor,Maintain satisfaction; offer loyalty benefits and monitor for behavioral change
+CUST-1009,Low Engagement Customers,12,Low Risk,2 or more support tickets,Maintain satisfaction; offer loyalty benefits and monitor for behavioral change
+CUST-1010,At-Risk Customers,99,High Risk,Tenure 6 months or less; Month-to-month contract; 4 or more support tickets; UPI payment method,"Priority retention campaign: personal outreach, support review, contract/pricing review; assign account-care escalation"
+CUST-1011,Loyal Customers,0,Low Risk,No dominant rule-based risk factor,Maintain satisfaction; offer loyalty benefits and monitor for behavioral change
+CUST-1012,Low Engagement Customers,58,Medium Risk,Month-to-month contract; 2 or more support tickets; Debit Card payment method,"Engagement campaign: proactive check-in, usage guidance, and satisfaction follow-up"
+CUST-1013,Low Engagement Customers,0,Low Risk,No dominant rule-based risk factor,Maintain satisfaction; offer loyalty benefits and monitor for behavioral change
+CUST-1014,At-Risk Customers,99,High Risk,Tenure 6 months or less; Month-to-month contract; 4 or more support tickets; UPI payment method,"Priority retention campaign: personal outreach, support review, contract/pricing review; assign account-care escalation"
+CUST-1015,High Value Customers,0,Low Risk,No dominant rule-based risk factor,Maintain satisfaction; offer loyalty benefits and monitor for behavioral change

@@ -1,0 +1,16 @@
+CustomerID,Gender,Age,TenureMonths,SubscriptionType,MonthlyCharges,TotalCharges,ContractType,SupportTickets,PaymentMethod,Churn,CustomerSegment,TenureRiskPoints,ContractRiskPoints,SupportRiskPoints,PaymentRiskPoints,RawRiskPoints,ChurnRiskScore,RiskCategory,MainRiskReasons,ChurnFlag
+CUST-1001,Female,34,12,Basic,49.99,599.88,Month-to-Month,3,Credit Card,Yes,New Customers,15,30,10,0,55,66,High Risk,Tenure 12 months or less; Month-to-month contract; 2 or more support tickets,1
+CUST-1002,Male,45,24,Pro,79.99,1919.76,One Year,1,Bank Transfer,No,Loyal Customers,0,0,0,0,0,0,Low Risk,No dominant rule-based risk factor,0
+CUST-1003,Female,29,6,Basic,49.99,299.94,Month-to-Month,5,UPI,Yes,At-Risk Customers,25,30,20,7,82,99,High Risk,Tenure 6 months or less; Month-to-month contract; 4 or more support tickets; UPI payment method,1
+CUST-1004,Male,52,36,Enterprise,149.99,5399.64,Two Year,0,Credit Card,No,High Value Customers,0,0,0,0,0,0,Low Risk,No dominant rule-based risk factor,0
+CUST-1005,Female,41,8,Pro,79.99,639.92,Month-to-Month,4,Debit Card,Yes,At-Risk Customers,15,30,20,8,73,88,High Risk,Tenure 12 months or less; Month-to-month contract; 4 or more support tickets; Debit Card payment method,1
+CUST-1006,Male,31,18,Basic,49.99,899.82,One Year,2,UPI,No,Low Engagement Customers,0,0,10,7,17,20,Low Risk,2 or more support tickets; UPI payment method,0
+CUST-1007,Female,23,3,Basic,49.99,149.97,Month-to-Month,6,Credit Card,Yes,At-Risk Customers,25,30,20,0,75,90,High Risk,Tenure 6 months or less; Month-to-month contract; 4 or more support tickets,1
+CUST-1008,Male,60,48,Enterprise,149.99,7199.52,Two Year,1,Bank Transfer,No,High Value Customers,0,0,0,0,0,0,Low Risk,No dominant rule-based risk factor,0
+CUST-1009,Female,38,15,Pro,79.99,1199.85,One Year,2,Credit Card,No,Low Engagement Customers,0,0,10,0,10,12,Low Risk,2 or more support tickets,0
+CUST-1010,Male,27,4,Basic,49.99,199.96,Month-to-Month,4,UPI,Yes,At-Risk Customers,25,30,20,7,82,99,High Risk,Tenure 6 months or less; Month-to-month contract; 4 or more support tickets; UPI payment method,1
+CUST-1011,Female,49,30,Enterprise,149.99,4499.7,Two Year,0,Credit Card,No,Loyal Customers,0,0,0,0,0,0,Low Risk,No dominant rule-based risk factor,0
+CUST-1012,Male,33,14,Pro,79.99,1119.86,Month-to-Month,3,Debit Card,Yes,Low Engagement Customers,0,30,10,8,48,58,Medium Risk,Month-to-month contract; 2 or more support tickets; Debit Card payment method,1
+CUST-1013,Female,55,22,Basic,49.99,1099.78,One Year,1,Bank Transfer,No,Low Engagement Customers,0,0,0,0,0,0,Low Risk,No dominant rule-based risk factor,0
+CUST-1014,Male,26,2,Basic,49.99,99.98,Month-to-Month,5,UPI,Yes,At-Risk Customers,25,30,20,7,82,99,High Risk,Tenure 6 months or less; Month-to-month contract; 4 or more support tickets; UPI payment method,1
+CUST-1015,Female,43,40,Enterprise,149.99,5999.6,Two Year,1,Credit Card,No,High Value Customers,0,0,0,0,0,0,Low Risk,No dominant rule-based risk factor,0
